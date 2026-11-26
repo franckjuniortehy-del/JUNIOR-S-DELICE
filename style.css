@@ -1,0 +1,491 @@
+/* ===================================================
+   JUNIOR'S DELICES — Feuille de style "Chic"
+   Palette : Crème #f7f1e8 | Anthracite #1c1a18
+             Terracotta #c4602f | Or #b8935a
+=================================================== */
+
+:root {
+  --creme: #f7f1e8;
+  --creme-clair: #faf7f2;
+  --anthracite: #1c1a18;
+  --anthracite-clair: #2a2724;
+  --terracotta: #c4602f;
+  --terracotta-fonce: #a44e24;
+  --or: #b8935a;
+  --texte-doux: #6b625a;
+  --ombre: rgba(28, 26, 24, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", "Playfair Display", "Times New Roman", serif;
+  color: var(--anthracite);
+  background-color: var(--creme);
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: "Georgia", "Playfair Display", serif;
+  font-weight: 700;
+  color: var(--anthracite);
+  letter-spacing: 0.3px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===================== HEADER ===================== */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--anthracite);
+  color: var(--creme-clair);
+  padding: 22px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--or);
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--or);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+header nav ul li a {
+  color: var(--creme-clair);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--or);
+  transition: width 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: var(--or);
+}
+
+header nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* ===================== HERO ===================== */
+
+#hero {
+  position: relative;
+  background-image:
+    linear-gradient(rgba(28, 26, 24, 0.65), rgba(28, 26, 24, 0.65)),
+    url("https://i.pinimg.com/1200x/d3/6e/28/d36e28e1ce670f160808a297534bd7a8.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 140px 40px;
+  text-align: center;
+  color: var(--creme-clair);
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero h1 {
+  font-size: 2.4rem;
+  max-width: 850px;
+  margin: 0 auto 22px;
+  line-height: 1.35;
+  color: var(--creme-clair);
+  font-style: italic;
+}
+
+#hero p {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  font-size: 1.05rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--creme);
+  font-weight: 300;
+}
+
+#hero p span {
+  font-weight: 700;
+  color: var(--or);
+  font-style: italic;
+}
+
+.btn {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--or);
+  border: 1px solid var(--or);
+  padding: 14px 38px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 15px;
+  transition: all 0.35s ease;
+}
+
+.btn:hover {
+  background-color: var(--or);
+  color: var(--anthracite);
+}
+
+/* ===================== SECTIONS GÉNÉRALES ===================== */
+
+section {
+  padding: 90px 40px;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.1rem;
+  margin-bottom: 50px;
+  position: relative;
+  font-style: italic;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 1px;
+  background-color: var(--or);
+  margin: 18px auto 0;
+}
+
+/* ===================== MENU ===================== */
+
+.cartes-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.carte {
+  background-color: var(--creme-clair);
+  overflow: hidden;
+  border: 1px solid rgba(184, 147, 90, 0.25);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px var(--ombre);
+  border-color: var(--or);
+}
+
+.carte img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  filter: saturate(1.05);
+}
+
+.carte h3 {
+  font-size: 1.2rem;
+  padding: 18px 20px 6px;
+  color: var(--anthracite);
+}
+
+.carte p {
+  padding: 0 20px 16px;
+  font-size: 0.9rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--texte-doux);
+}
+
+.carte p:last-of-type {
+  font-weight: 700;
+  color: var(--terracotta);
+  font-family: "Georgia", serif;
+  font-style: italic;
+}
+
+/* ===================== APROPOS ===================== */
+
+#apropos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+  background-color: var(--anthracite-clair);
+  color: var(--creme-clair);
+}
+
+#apropos img {
+  flex: 1 1 420px;
+  filter: grayscale(15%);
+  border: 1px solid var(--or);
+}
+
+.texte-apropos {
+  flex: 1 1 400px;
+}
+
+.texte-apropos h2 {
+  text-align: left;
+  color: var(--creme-clair);
+}
+
+.texte-apropos h2::after {
+  margin: 18px 0 0;
+}
+
+.texte-apropos p {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #cfc7bb;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+/* ===================== GALERIE ===================== */
+
+.grille-galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 4px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grille-galerie img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  filter: grayscale(10%);
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.grille-galerie img:hover {
+  transform: scale(1.04);
+  filter: grayscale(0%);
+}
+
+/* ===================== AVIS ===================== */
+
+#avis {
+  background-color: var(--terracotta);
+  color: var(--creme-clair);
+}
+
+#avis h2 {
+  color: var(--creme-clair);
+}
+
+.cartes-avis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cartes-avis blockquote {
+  padding: 30px;
+  border: 1px solid rgba(250, 247, 242, 0.4);
+}
+
+.cartes-avis p {
+  font-style: italic;
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+}
+
+.cartes-avis cite {
+  color: var(--anthracite);
+  font-weight: 700;
+  font-style: normal;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===================== CONTACT ===================== */
+
+#contact {
+  background-color: var(--creme);
+}
+
+.contact-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#contact form {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+#contact label {
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--texte-doux);
+}
+
+#contact input,
+#contact textarea {
+  padding: 13px 15px;
+  border: none;
+  border-bottom: 1px solid var(--anthracite);
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  outline: none;
+  border-color: var(--or);
+}
+
+#contact button {
+  background-color: var(--anthracite);
+  color: var(--or);
+  border: none;
+  padding: 15px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+#contact button:hover {
+  background-color: var(--terracotta);
+  color: var(--creme-clair);
+}
+
+.carte-plan {
+  flex: 1 1 400px;
+  min-height: 300px;
+  background-color: var(--anthracite-clair);
+  border: 1px solid var(--or);
+}
+
+.carte-plan {
+  display: flex;
+  flex-direction: column;
+}
+
+#map {
+  flex: 1;
+  min-height: 300px;
+}
+
+#info-position {
+  padding: 10px 15px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+  color: var(--creme-clair);
+}
+
+/* ===================== FOOTER ===================== */
+
+footer {
+  background-color: var(--anthracite);
+  color: var(--creme-clair);
+  text-align: center;
+  padding: 50px 20px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.reseaux-sociaux {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 18px 0;
+}
+
+.reseaux-sociaux a {
+  color: var(--or);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.reseaux-sociaux a:hover {
+  color: var(--creme-clair);
+}
+
+footer p {
+  font-size: 0.8rem;
+  color: #a89c8d;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  #hero h1 {
+    font-size: 1.7rem;
+  }
+
+  section {
+    padding: 60px 20px;
+  }
+}
